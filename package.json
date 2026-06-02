@@ -1,0 +1,12 @@
+{
+  "name": "apexhub-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium ApexHub Pro static app prototype with multilingual UI, app store, social, reels, messenger, and admin screens.",
+  "scripts": {
+    "test": "node tests/smoke.test.js",
+    "serve": "python3 -m http.server 4173"
+  },
+  "keywords": ["apexhub", "prototype", "app-store", "social", "multilingual"],
+  "license": "UNLICENSED"
+}
