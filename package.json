@@ -1,12 +1,25 @@
 {
-  "name": "apexhub-pro",
-  "version": "1.0.0",
+  "name": "apexhub-premium-store",
+  "version": "0.1.0",
   "private": true,
-  "description": "Premium ApexHub Pro static app prototype with multilingual UI, app store, social, reels, messenger, and admin screens.",
   "scripts": {
-    "test": "node tests/smoke.test.js",
-    "serve": "python3 -m http.server 4173"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
-  "keywords": ["apexhub", "prototype", "app-store", "social", "multilingual"],
-  "license": "UNLICENSED"
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@supabase/supabase-js": "2.0.0",
+    "framer-motion": "10.12.16"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.14",
+    "postcss": "8.4.21",
+    "tailwindcss": "3.5.3",
+    "eslint": "8.38.0",
+    "eslint-config-next": "14.0.0"
+  }
 }
